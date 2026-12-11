@@ -25,7 +25,6 @@ I'm a Computer Science undergraduate at **Dayananda Sagar College of Engineering
 |---|---|
 | ⚙️ **Focus** | Backend engineering, REST APIs, databases, scalable applications |
 | 🤖 **Exploring** | Machine learning and AI-powered applications |
-| 🧠 **Problem solving** | 250+ LeetCode problems, 100-day streak, C++ DSA solutions |
 | 🏆 **Recognition** | Top 5 — Zero to One college hackathon |
 | 🎯 **Goal** | Software engineer at the intersection of backend systems and AI |
 
